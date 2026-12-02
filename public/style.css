@@ -54,7 +54,7 @@ h1{font:700 clamp(42px,8.6vw,92px)/0.98 var(--display);letter-spacing:.02em;text
 .btn:hover{background:var(--red-deep);color:#fff;border-color:var(--red-deep)}
 .btn-ghost{background:transparent;color:var(--cream);border:2px solid var(--tan)}
 .btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
-.band > .wrap > .ctas .btn-ghost,.band > .wrap .card .btn-ghost{color:var(--ink)}
+.band:not(.ink) > .wrap > .ctas .btn-ghost,.band:not(.ink) > .wrap .card .btn-ghost{color:var(--ink)}
 .band:not(.ink) .ctas .btn-ghost{color:var(--ink);border-color:var(--ink)}
 .band:not(.ink) .ctas .btn-ghost:hover{border-color:var(--red);color:var(--red)}
 .band.ink .btn-ghost,.band.ink .card .btn-ghost{color:var(--cream);border-color:var(--tan)}
