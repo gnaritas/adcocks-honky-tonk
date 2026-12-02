@@ -11,7 +11,8 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 var(--serif)}
+body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.65 var(--serif);display:flex;flex-direction:column;min-height:100vh}
+main{flex:1 0 auto}
 .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 a{color:var(--red)}
 a:hover{color:var(--red-deep)}
@@ -116,6 +117,8 @@ h2{font:700 clamp(27px,4.6vw,42px)/1.06 var(--display);letter-spacing:.02em;text
 .utilband h1{color:var(--ink);font-size:clamp(34px,6vw,64px)}
 .utilband p{max-width:640px;margin:0 auto 10px}
 .utilband .ctas{justify-content:center}
+.utilband .btn-ghost{color:var(--ink);border-color:var(--ink)}
+.utilband .btn-ghost:hover{border-color:var(--red);color:var(--red)}
 
 /* prose pages (privacy) */
 .prose{max-width:780px}
@@ -139,7 +142,7 @@ h2{font:700 clamp(27px,4.6vw,42px)/1.06 var(--display);letter-spacing:.02em;text
 .faq details p{margin:10px 0 2px}
 
 /* footer */
-footer.site{background:var(--ink);color:var(--cream);padding:52px 0 26px;border-top:4px solid var(--red)}
+footer.site{background:var(--ink);color:var(--cream);padding:52px 0 26px;border-top:4px solid var(--red);margin-top:auto}
 .footgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;padding-bottom:30px}
 footer.site h3{font:700 13px/1.2 var(--display);letter-spacing:.18em;text-transform:uppercase;color:var(--amber);margin:0 0 12px}
 footer.site p{margin:0 0 8px;font-size:15px}
