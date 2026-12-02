@@ -57,6 +57,8 @@ h1{font:700 clamp(42px,8.6vw,92px)/0.98 var(--display);letter-spacing:.02em;text
 .band > .wrap > .ctas .btn-ghost,.band > .wrap .card .btn-ghost{color:var(--ink)}
 .band:not(.ink) .ctas .btn-ghost{color:var(--ink);border-color:var(--ink)}
 .band:not(.ink) .ctas .btn-ghost:hover{border-color:var(--red);color:var(--red)}
+.band.ink .btn-ghost,.band.ink .card .btn-ghost{color:var(--cream);border-color:var(--tan)}
+.band.ink .btn-ghost:hover,.band.ink .card .btn-ghost:hover{border-color:var(--amber);color:var(--amber)}
 
 /* bands */
 .band{padding:62px 0}
@@ -127,8 +129,8 @@ h2{font:700 clamp(27px,4.6vw,42px)/1.06 var(--display);letter-spacing:.02em;text
 
 /* page hero for subpages */
 .pagehero{background:var(--cream2);border-bottom:1px solid var(--line);padding:54px 0 40px}
-.crumbs{font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px;color:var(--muted)}
-.crumbs a{color:var(--muted)}
+.crumbs{font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 14px;color:var(--ink)}
+.crumbs a{color:var(--ink)}
 .crumbs a:hover{color:var(--red)}
 .pagehero h1{color:var(--ink);font-size:clamp(34px,6.4vw,72px)}
 .pagehero .lead{color:var(--ink)}
@@ -139,6 +141,8 @@ h2{font:700 clamp(27px,4.6vw,42px)/1.06 var(--display);letter-spacing:.02em;text
 .faq details{border-bottom:1px solid var(--line);padding:14px 0}
 .faq summary{font:700 16px/1.35 var(--display);letter-spacing:.04em;text-transform:uppercase;cursor:pointer;color:var(--ink)}
 .faq summary:hover{color:var(--red)}
+.band.ink .faq summary{color:var(--cream)}
+.band.ink .faq summary:hover{color:var(--amber)}
 .faq details p{margin:10px 0 2px}
 
 /* footer */
